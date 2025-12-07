@@ -1,0 +1,11 @@
+sentence-transformers==2.2.2
+langchain
+langchain-community
+langchain-openai
+langchain-pinecone
+langchain-experimental
+pinecone-client[grpc]
+pypdf
+flask
+python-dotenv
+-e .
